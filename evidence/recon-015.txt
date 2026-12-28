@@ -1,0 +1,22 @@
+Command: curl -s -b cookies-student1.txt http://127.0.0.1:4871/notices/1
+Target: 127.0.0.1:4871
+Purpose: Notice page as student
+Exit code: 0
+
+Links found: /, /files?name=timetable-dec.txt, /logout, /style.css
+Forms found: <form class="search" action="/search" role="search"> | <form method="post" action="/notices/1/comments">
+Input names: q, text
+
+--- output (redacted) ---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mid-semester exam timetable | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><span>Rohan Das &middot; student</span> <a href="/logout">Log out</a></nav></header>
+<main><article><h1>Mid-semester exam timetable</h1><time>2026-11-20</time><p>The timetable is in <a href="/files?name=timetable-dec.txt">the files area</a>.</p>
+<p>Check your <strong>room number</strong> before the first paper.</p></article>
+<section><h2>Comments</h2><ul class="comments"><li><strong>Rohan Das</strong> <time>2026-11-21</time><p>Thanks for sharing. Is room 204 in the old block?</p></li><li><strong>Meera Iyer</strong> <time>2026-11-21</time><p>Yes, first floor of the old block.</p></li></ul><form method="post" action="/notices/1/comments"><label for="text">Add a comment</label>
+<textarea id="text" name="text" rows="3" maxlength="500"></textarea><button>Post comment</button></form></section></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>

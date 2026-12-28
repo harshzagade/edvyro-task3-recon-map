@@ -1,0 +1,32 @@
+Command: curl -s -i http://127.0.0.1:4871/no-such-path
+Target: 127.0.0.1:4871
+Purpose: Error behaviour: unknown path
+Exit code: 0
+
+Links found: 
+Forms found: 
+Input names: 
+
+--- output (redacted) ---
+HTTP/1.1 404 Not Found
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Security-Policy: default-src 'none'
+X-Content-Type-Options: nosniff
+Content-Type: text/html; charset=utf-8
+Content-Length: 151
+Date: Sun, 27 Dec 2026 19:42:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Error</title>
+</head>
+<body>
+<pre>Cannot GET /no-such-path</pre>
+</body>
+</html>

@@ -1,0 +1,36 @@
+Command: grep -nE "currentUser|requireLogin|Object.assign|path.join|res.cookie|log\(|Access-Control|err.stack|debug" practice-target/src/app.js; grep -n "c.text\|md.render\|search =" practice-target/src/views.js
+Target: local source (target 127.0.0.1:4871)
+Purpose: White-box pass: auth, cookie, file path, logging, CORS, error handling, unescaped output
+Exit code: 0
+
+--- output (redacted) ---
+9:const UPLOADS = path.join(__dirname, '..', 'uploads');
+12:  debug: process.env.DEBUG !== 'false',
+23:  const log = options.log || ((...args) => console.log(...args));
+27:  app.use(express.static(path.join(__dirname, '..', 'public')));
+31:    res.set('Access-Control-Allow-Origin', req.headers.origin || '*');
+32:    res.set('Access-Control-Allow-Credentials', 'true');
+36:  function currentUser(req) {
+43:  function requireLogin(req, res, next) {
+44:    req.user = currentUser(req);
+51:  app.get('/', (req, res) => res.send(views.home(db.notices, currentUser(req))));
+55:    if (!notice) return res.status(404).send(views.notFound(currentUser(req)));
+57:    res.send(views.notice(notice, comments, usersById(), currentUser(req)));
+61:    const user = currentUser(req);
+69:  app.post('/notices', requireLogin, (req, res) => {
+83:    res.send(views.search(q, results, currentUser(req)));
+86:  app.get('/login', (req, res) => res.send(views.login('', currentUser(req))));
+89:    log('login attempt', req.body);
+98:    res.cookie('session', Buffer.from(user.email).toString('base64'));
+107:  app.get('/api/me', requireLogin, (req, res) => {
+117:  app.get('/api/users/:id', requireLogin, (req, res) => {
+123:  app.patch('/api/profile', requireLogin, (req, res) => {
+124:    Object.assign(req.user, req.body);
+130:    const file = path.join(UPLOADS, String(req.query.name || ''));
+137:  app.get('/admin/export', requireLogin, (req, res) => {
+144:  app.get('/debug/config', (req, res) => {
+145:    if (!config.debug) return res.status(404).end();
+150:    res.status(500).type('text/plain').send(err.stack);
+38:    return `<li><strong>${esc(author)}</strong> <time>${esc(c.created)}</time><p>${c.text}</p></li>`;
+44:  return page(notice.title, `<article><h1>${esc(notice.title)}</h1><time>${esc(notice.created)}</time>${md.render(notice.body)}</article>
+48:exports.search = (q, results, user) => page('Search', `<h1>Search</h1><p>${results.length} result(s) for <b>${q}</b></p>${list(results)}`, user);

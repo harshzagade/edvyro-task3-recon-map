@@ -1,0 +1,20 @@
+Command: curl -s -i -c cookies-faculty.txt -X POST http://127.0.0.1:4871/login --data-urlencode email=[faculty lab email] --data-urlencode password=[lab password redacted]
+Target: 127.0.0.1:4871
+Purpose: Log in as faculty lab account; check session cookie
+Exit code: 0
+
+--- output (redacted) ---
+HTTP/1.1 302 Found
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Set-Cookie: session=bWVl...cGxl; Path=/
+Location: /
+Vary: Accept
+Content-Type: text/plain; charset=utf-8
+Content-Length: 23
+Date: Sun, 27 Dec 2026 19:42:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+Found. Redirecting to /

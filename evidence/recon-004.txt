@@ -1,0 +1,19 @@
+Command: curl -s http://127.0.0.1:4871/
+Target: 127.0.0.1:4871
+Purpose: Home page as stranger: pages, links, forms
+Exit code: 0
+
+Links found: /, /login, /notices/1, /notices/2, /notices/3, /style.css
+Forms found: <form class="search" action="/search" role="search">
+Input names: q
+
+--- output (redacted) ---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notices | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><h1>Notices</h1><ul class="notices"><li><a href="/notices/1">Mid-semester exam timetable</a> <time>2026-11-20</time></li><li><a href="/notices/2">Library hours during exams</a> <time>2026-11-24</time></li><li><a href="/notices/3">Exam rules</a> <time>2026-11-26</time></li></ul></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>

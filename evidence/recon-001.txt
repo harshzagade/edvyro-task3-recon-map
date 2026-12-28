@@ -1,0 +1,7 @@
+Command: ss -tlnp | grep 4871
+Target: 127.0.0.1:4871
+Purpose: Confirm the target listens on loopback only before recon
+Exit code: 0
+
+--- output (redacted) ---
+LISTEN 0      0          127.0.0.1:4871      0.0.0.0:*    users:(("MainThread",pid=2923,fd=18))

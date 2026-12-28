@@ -1,0 +1,27 @@
+Command: curl -s -i 'http://127.0.0.1:4871/files?name=timetable-dec.txt'
+Target: 127.0.0.1:4871
+Purpose: File linked from notice 1
+Exit code: 0
+
+--- output (redacted) ---
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: text/plain; charset=utf-8
+Content-Length: 504
+ETag: W/"1f8-i7dmpZg+AJGZfVxeoZGjLuGOXWM"
+Date: Sun, 27 Dec 2026 19:42:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+Mid-semester exam timetable, December 2026 (fictional)
+
+Day        Date     Paper                     Time    Room
+Monday     7 Dec    Data Structures           10:00   204 (old block)
+Tuesday    8 Dec    Discrete Mathematics      10:00   204 (old block)
+Wednesday  9 Dec    Database Systems          14:00   112 (main block)
+Thursday   10 Dec   Computer Networks         10:00   118 (main block)
+Friday     11 Dec   Technical Writing         14:00   Hall B
+
+Bring your ID card. Arrive 15 minutes early.

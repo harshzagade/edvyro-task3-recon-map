@@ -1,0 +1,23 @@
+Command: python3 compare asset register with in-scope scan hosts (local files only)
+Target: local file (VidyaLab scan, analysis only)
+Purpose: Part B: unregistered, missing and unexpected services
+Exit code: 0
+
+--- output (redacted) ---
+Authorized range: 192.0.2.0/28 (.1 to .14)
+Scan command range: 192.0.2.0/27 (from scan file) - wider than authorized
+In-scope open ports: 31 on 10 hosts
+Out-of-range rows excluded: 2 on 1 host(s) - excluded, not analysed
+Unregistered in-scope hosts: ['192.0.2.10']
+Registered hosts missing from scan: ['192.0.2.13']
+192.0.2.1 lab-gw: found 22/ssh, 53/domain, 80/http | expected: ssh, dns, web admin | note: Admin page should be HTTPS only
+192.0.2.5 lab-web01: found 22/ssh, 80/http, 443/https, 8080/http | expected: ssh, http, https | note: Tomcat test instance was meant to be removed in 2024
+192.0.2.6 lab-db01: found 22/ssh, 3306/mysql, 6379/redis | expected: ssh, mysql | note: Database ports should accept connections from lab-web01 only
+192.0.2.7 lab-files01: found 21/ftp, 22/ssh, 139/netbios-ssn, 445/netbios-ssn | expected: ssh, smb | note: FTP was switched off in 2025 (per the technician)
+192.0.2.8 lab-ci01: found 22/ssh, 8080/http | expected: ssh, jenkins
+192.0.2.9 lab-win01: found 135/msrpc, 139/netbios-ssn, 445/microsoft-ds, 3389/ms-wbt-server | expected: rdp, smb | note: RDP for the technician only
+192.0.2.10 (unregistered): found 80/http, 554/rtsp | expected: NOT REGISTERED
+192.0.2.11 lab-mon01: found 22/ssh, 3000/http, 9090/http | expected: ssh, grafana | note: Prometheus should listen on localhost only
+192.0.2.12 lab-print01: found 80/http, 631/ipp, 9100/jetdirect | expected: ipp, web
+192.0.2.14 lab-dev02: found 22/ssh, 111/rpcbind, 2049/nfs_acl | expected: ssh | note: Scheduled for retirement; runs CentOS 7
+Wrote submission/services.csv with 31 in-scope rows (out-of-range rows removed)

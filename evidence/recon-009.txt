@@ -1,0 +1,22 @@
+Command: curl -s http://127.0.0.1:4871/login
+Target: 127.0.0.1:4871
+Purpose: Login page and form
+Exit code: 0
+
+Links found: /, /login, /style.css
+Forms found: <form class="search" action="/search" role="search"> | <form method="post" action="/login">
+Input names: q, email, password
+
+--- output (redacted) ---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><h1>Log in</h1>
+<form method="post" action="/login"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="username">
+<label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password">
+<button>Log in</button></form></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>

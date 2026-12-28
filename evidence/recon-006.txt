@@ -1,0 +1,29 @@
+Command: curl -s http://127.0.0.1:4871/notices/2 http://127.0.0.1:4871/notices/3
+Target: 127.0.0.1:4871
+Purpose: Other notice pages as stranger
+Exit code: 0
+
+Links found: /, /files?name=exam-rules.txt, /login, /style.css
+Forms found: <form class="search" action="/search" role="search"> | <form class="search" action="/search" role="search">
+Input names: q, q
+
+--- output (redacted) ---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Library hours during exams | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><article><h1>Library hours during exams</h1><time>2026-11-24</time><p>The library stays open until <strong>9 pm</strong> from 1 to 19 December. Silent zones are on the first floor.</p></article>
+<section><h2>Comments</h2><ul class="comments"><li>No comments yet.</li></ul><p><a href="/login">Log in</a> to comment.</p></section></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html><!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exam rules | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><article><h1>Exam rules</h1><time>2026-11-26</time><p>Read the <a href="/files?name=exam-rules.txt">exam rules</a> before your first paper. <em>Phones stay in your bag.</em></p></article>
+<section><h2>Comments</h2><ul class="comments"><li>No comments yet.</li></ul><p><a href="/login">Log in</a> to comment.</p></section></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>

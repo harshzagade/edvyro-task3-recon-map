@@ -1,0 +1,18 @@
+Command: curl -s -i http://127.0.0.1:4871/api/notices/1
+Target: 127.0.0.1:4871
+Purpose: Confirm source-only API notice route as stranger
+Exit code: 0
+
+--- output (redacted) ---
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: application/json; charset=utf-8
+Content-Length: 382
+ETag: W/"17e-DdAisbbkWTuADtYp4rZJopN++e4"
+Date: Sun, 27 Dec 2026 19:42:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":1,"title":"Mid-semester exam timetable","body":"The timetable is in [the files area](/files?name=timetable-dec.txt).\n\nCheck your **room number** before the first paper.","author":2,"created":"2026-11-20","html":"<p>The timetable is in <a href=\"/files?name=timetable-dec.txt\">the files area</a>.</p>\n<p>Check your <strong>room number</strong> before the first paper.</p>"}

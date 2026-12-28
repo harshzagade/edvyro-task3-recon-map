@@ -1,0 +1,27 @@
+Command: grep -nE "app\.(get|post|patch|put|delete|use)" practice-target/src/app.js
+Target: local source (target 127.0.0.1:4871)
+Purpose: White-box pass: every route defined in source
+Exit code: 0
+
+--- output (redacted) ---
+25:  app.use(express.json());
+26:  app.use(express.urlencoded({ extended: false }));
+27:  app.use(express.static(path.join(__dirname, '..', 'public')));
+30:  app.use((req, res, next) => {
+51:  app.get('/', (req, res) => res.send(views.home(db.notices, currentUser(req))));
+53:  app.get('/notices/:id', (req, res) => {
+60:  app.post('/notices/:id/comments', (req, res) => {
+69:  app.post('/notices', requireLogin, (req, res) => {
+79:  app.get('/search', (req, res) => {
+86:  app.get('/login', (req, res) => res.send(views.login('', currentUser(req))));
+88:  app.post('/login', (req, res) => {
+102:  app.get('/logout', (req, res) => {
+107:  app.get('/api/me', requireLogin, (req, res) => {
+112:  app.get('/api/notices/:id', (req, res) => {
+117:  app.get('/api/users/:id', requireLogin, (req, res) => {
+123:  app.patch('/api/profile', requireLogin, (req, res) => {
+129:  app.get('/files', (req, res) => {
+137:  app.get('/admin/export', requireLogin, (req, res) => {
+142:  app.get('/go', (req, res) => res.redirect(String(req.query.to || '/')));
+144:  app.get('/debug/config', (req, res) => {
+149:  app.use((err, req, res, next) => {

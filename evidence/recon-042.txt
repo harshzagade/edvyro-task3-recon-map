@@ -1,0 +1,19 @@
+Command: python3 scripts/parse_scan.py data/lab-network-scan.xml services.csv
+Target: local file (VidyaLab scan, analysis only)
+Purpose: Part B: turn recorded scan XML into a table (local file only, no probing)
+Exit code: 0
+
+--- output (redacted) ---
+Scan command: nmap -sV -sC -oA vidyalab-2026-12-01 192.0.2.0/27
+33 open ports on 11 hosts written to /home/hatch/workspace/edvyro-task3-2026-12-28/work/services-raw.csv
+  192.0.2.1       22/ssh, 53/domain, 80/http
+  192.0.2.5       22/ssh, 80/http, 443/https, 8080/http
+  192.0.2.6       22/ssh, 3306/mysql, 6379/redis
+  192.0.2.7       21/ftp, 22/ssh, 139/netbios-ssn, 445/netbios-ssn
+  192.0.2.8       22/ssh, 8080/http
+  192.0.2.9       135/msrpc, 139/netbios-ssn, 445/microsoft-ds, 3389/ms-wbt-server
+  192.0.2.10      80/http, 554/rtsp
+  192.0.2.11      22/ssh, 3000/http, 9090/http
+  192.0.2.12      80/http, 631/ipp, 9100/jetdirect
+  192.0.2.14      22/ssh, 111/rpcbind, 2049/nfs_acl
+  [1 out-of-range host excluded from inventory - see workbook Lab network sheet]

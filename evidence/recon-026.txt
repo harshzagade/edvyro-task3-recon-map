@@ -1,0 +1,30 @@
+Command: curl -s -i http://127.0.0.1:4871/notices/999
+Target: 127.0.0.1:4871
+Purpose: Error behaviour: unknown notice ID
+Exit code: 0
+
+Links found: /, /login, /style.css
+Forms found: <form class="search" action="/search" role="search">
+Input names: q
+
+--- output (redacted) ---
+HTTP/1.1 404 Not Found
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: text/html; charset=utf-8
+Content-Length: 696
+ETag: W/"2b8-7Zz5It/MEXY4jx0wcBxkBoPq1GA"
+Date: Sun, 27 Dec 2026 19:42:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Not found | Vidyanta Notice Board</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><a class="brand" href="/">Vidyanta Notice Board</a>
+<form class="search" action="/search" role="search"><input name="q" placeholder="Search notices" aria-label="Search notices"><button>Search</button></form>
+<nav><a href="/login">Log in</a></nav></header>
+<main><h1>Not found</h1><p>That notice does not exist.</p></main>
+<footer>Practice target made by EdVyro. Every person and notice is fictional. Run it only on your own computer.</footer>
+</body></html>

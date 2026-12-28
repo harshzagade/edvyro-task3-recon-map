@@ -1,0 +1,18 @@
+Command: curl -s -i -b cookies-student2.txt http://127.0.0.1:4871/api/users/4
+Target: 127.0.0.1:4871
+Purpose: Confirm source-only user API with own ID only (phone redacted)
+Exit code: 0
+
+--- output (redacted) ---
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: application/json; charset=utf-8
+Content-Length: 115
+ETag: W/"73-gx9vrSGwNDZTAkMS8Xn2BLU9TtU"
+Date: Sun, 27 Dec 2026 19:42:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":4,"name":"Fatima Shaikh","email":"[lab email redacted]","role":"student","phone":"[fictional phone redacted]"}

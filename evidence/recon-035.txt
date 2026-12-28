@@ -1,0 +1,28 @@
+Command: curl -s -i http://127.0.0.1:4871/api/notices/999
+Target: 127.0.0.1:4871
+Purpose: Error behaviour: unknown API notice ID
+Exit code: 0
+
+--- output (redacted) ---
+HTTP/1.1 500 Internal Server Error
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: text/plain; charset=utf-8
+Content-Length: 1308
+ETag: W/"51c-rhczjKOZghu21+oICCtsWIUGSHk"
+Date: Sun, 27 Dec 2026 19:42:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+TypeError: Cannot read properties of undefined (reading 'body')
+    at [local path redacted]:114:50
+    at Layer.handleRequest ([local path redacted]:169:33)
+    at next ([local path redacted]:163:13)
+    at Route.dispatch ([local path redacted]:123:3)
+    at handle ([local path redacted]:449:11)
+    at Layer.handleRequest ([local path redacted]:169:33)
+    at [local path redacted]:309:15
+    at param ([local path redacted]:637:14)
+    at param ([local path redacted]:647:14)
+    at processParams ([local path redacted]:700:3)

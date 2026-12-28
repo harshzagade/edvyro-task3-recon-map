@@ -1,0 +1,15 @@
+Command: node scripts/check-isolation.js 4871
+Target: 127.0.0.1:4871
+Purpose: Isolation check before recon (pack script; also probes this computer's own addresses to prove they refuse)
+Exit code: 1
+
+--- output (redacted) ---
+Isolation check, 2026-12-27T19:42:59.009Z
+Ports: 4871
+This computer's network addresses: [own network address], [own network address]
+
+PASS  127.0.0.1:4871 answers (the lab is running)
+FAIL  [own network address]:4871 answers on "host0": bind the lab to 127.0.0.1 only
+PASS  [[own network address]]:4871 EPERM on "host0"
+
+1 check(s) failed: fix them before you test.

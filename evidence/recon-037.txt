@@ -1,0 +1,18 @@
+Command: curl -s -i -b cookies-student1.txt -X POST http://127.0.0.1:4871/notices --data-urlencode 'title=Recon check' --data-urlencode 'body=Student should not create this.'
+Target: 127.0.0.1:4871
+Purpose: Confirm source-only notice creation audience (student)
+Exit code: 0
+
+--- output (redacted) ---
+HTTP/1.1 403 Forbidden
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: application/json; charset=utf-8
+Content-Length: 42
+ETag: W/"2a-vZx794rgdJHLCnM8LYOSEyu2Ahc"
+Date: Sun, 27 Dec 2026 19:42:59 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Only faculty can post notices."}
