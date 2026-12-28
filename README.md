@@ -47,6 +47,14 @@ analysed. I did not probe any VidyaLab address.
   summary instead of being hidden.
 - All people, accounts and data in the lab are fictional.
 
+## EdVyro deliverables
+
+1. Network map: `attack-surface.png` and `attack-surface.svg`.
+2. Service inventory: `services.csv` and the workbook Services sheet.
+3. Risk register: workbook Hypotheses sheet, 14 prioritised hypotheses.
+4. Next-test plan: workbook Hypotheses sheet Safe test column and the
+   prioritised safe tests in `recon-summary.pdf`.
+
 ## Checklist proof
 
 1. Target recorded and inside isolated lab: recon-summary.pdf scope
