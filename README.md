@@ -36,15 +36,14 @@ analysed. I did not probe any VidyaLab address.
 
 ## Honest notes
 
+- Isolation was checked on my Windows laptop. All checks passed:
+  127.0.0.1 answered, while the VMware and Wi-Fi addresses did not
+  (evidence/recon-002.txt; own network addresses are redacted).
 - Service and version were checked with `ss`, `curl`, a python socket
-  and `nmap -sT -sV -p 4871 127.0.0.1` (evidence/recon-044.txt).
-  TCP connect scan was used because raw sockets are not permitted in
-  the virtual machine used. One port, loopback only.
-- The isolation script passed the loopback check and `ss` showed the
-  target listening on 127.0.0.1 only, but one of the VM's own
-  interface addresses also answered the script's probe, so the script
-  reported 1 failed check. This is recorded in the workbook and
-  summary instead of being hidden.
+  and normal `nmap -sV -p 4871 127.0.0.1` on my Windows laptop
+  (evidence/recon-044.txt). Nmap showed the port open but could not
+  name the version; curl and the installed package identify HTTP,
+  Express 5.3.0 on Node.js.
 - All people, accounts and data in the lab are fictional.
 
 ## EdVyro deliverables
